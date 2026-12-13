@@ -6,7 +6,7 @@
 int rzutKoscia(int sciany) {
     return (std::rand() % sciany) + 1;
 }
-
+ 
 class Istota {
 protected:
     std::string nazwa;
